@@ -1,0 +1,4 @@
+aiohttp>=3.9.0
+pyrogram>=2.0.0
+python-telegram-bot>=20.0
+git+https://github.com/bleach-hub/aportalsmp.git
